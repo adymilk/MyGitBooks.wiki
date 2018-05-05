@@ -1,1 +1,1 @@
-**# Welcome to the MyGitBooks wiki!**
+# Welcome to the MyGitBooks wiki!
